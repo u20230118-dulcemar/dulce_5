@@ -1,0 +1,11 @@
+body {
+ background-color: rgb(255, 244, 90);
+}
+h1 {
+ color: rgb(7, 0, 0);
+ text-align: center;
+}
+p {
+font-family: "Playwrite CU";
+ font-size: 20px;
+}
